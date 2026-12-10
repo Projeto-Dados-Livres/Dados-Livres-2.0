@@ -7,7 +7,7 @@
     font-style: normal;
 }
 @font-face {
-    font-family: 'Big Shoulders';
+    font-family: 'BigShoulders';
     src: url(../../assets/fonts/BigShoulders-VariableFont_opsz\,wght.woff2);
     font-weight: 100 700;
     font-style: normal;
@@ -25,5 +25,53 @@
     --branco: #ffffff;
     --fundo-de-pagina: #151617;
     --cinza: #323B50;
+
+}
+/* Estilização do HEADER
+
+
+
+
+*/
+.content-footer {
+    background-color: var(--azul-contraste);
+    
+}
+.content-footer {
+    padding: 41px 90px;
+}
+.name-icone {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+.logo-img {
+    width: 151.41px;
+    height: 153px;
+    filter: drop-shadow(1px 1px 0px var(--cinza)) 
+            drop-shadow(-1px -1px 0px var(--cinza)) 
+            drop-shadow(1px -1px 0px var(--cinza)) 
+            drop-shadow(-1px 1px 0px var(--cinza));
+    
+}
+
+
+
+.title-bold {
+    font-family: 'BigShoulders';
+    font-weight: 700;
+    font-size: 76.5px;
+    color: var(--branco);
+}
+.title-thin {
+    font-family: 'BigShoulders';
+    font-weight: 200;
+    color: var(--cinza);
+    letter-spacing: 10%;
+}
+.description {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
 
 }
