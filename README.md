@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="dadoslivres-logo.png" alt="Logo do Dados Livres" width="180" />
+<img src="assets/imgs/logo.png" alt="Logo do Dados Livres" width="180" />
 
 # Dados Livres
 
