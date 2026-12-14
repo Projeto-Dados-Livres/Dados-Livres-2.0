@@ -19,6 +19,10 @@
     text-decoration: none;
     font-family: 'Montserrat';
 }
+html, body {
+    width: 100vh;
+    min-width: 100%;
+}
 :root {
     --Realce-azul: #0071FF;
     --azul-contraste: #608BC1;
@@ -46,6 +50,7 @@
 }
 .name-icone {
     display: flex;
+    gap: 15px;
     justify-content: flex-start;
     align-items: flex-start;
 }
@@ -80,8 +85,7 @@
 }
 .description {
     display: flex;
-    justify-content: flex-end;
-    align-items: flex-end;
+
     color: #ffffff;
 
 }
@@ -107,4 +111,14 @@
 .name-footer p {
     font-size: 1.75rem;
     font-weight: 500;
+}
+.social-media {
+    display: flex;
+    gap: 20px;
+}
+.container-linha {
+    display: flex;
+    position: relative;
+    left: 450px;
+    top: -210px;
 }
