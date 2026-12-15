@@ -27,6 +27,7 @@ html, body {
     --Realce-azul: #0071FF;
     --azul-contraste: #608BC1;
     --branco: #ffffff;
+    --textos-footer : #E9E9E9;
     --fundo-de-pagina: #151617;
     --cinza: #323B50;
 
@@ -84,8 +85,7 @@ html, body {
     text-align: center;
 }
 .description {
-    display: flex;
-
+    display: absolute;
     color: #ffffff;
 
 }
@@ -101,20 +101,21 @@ html, body {
 
 }
 .footer-links {
-    position: relative;
-    top: 47.04px;
-    left: 70px;
+    padding: 40px 90px;
     display: flex;       /* Alinha os filhos na horizontal */
     align-items: center; /* Alinha o texto e os ícones verticalmente ao centro */
-    gap: 880px;           /* Cria um espaçamento de 15px entre o texto e os ícones */
+    gap: 600px;           /* Cria um espaçamento de 15px entre o texto e os ícones */
 }
-.name-footer p {
-    font-size: 1.75rem;
+.name-footer a {
+    font-size: 1.5rem;
+    text-decoration: underline;
+    color: var(--textos-footer);
     font-weight: 500;
 }
 .social-media {
     display: flex;
     gap: 20px;
+    margin-right: 20px;
 }
 .container-linha {
     display: flex;
