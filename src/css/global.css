@@ -20,7 +20,7 @@
     font-family: 'Montserrat';
 }
 html, body {
-    width: 100vh;
+    width: 100%;
     min-width: 100%;
 }
 :root {
@@ -38,22 +38,24 @@ html, body {
 
 
 */
-.container-footer {
+#container-footer {
     width: 100%;
     height: 495px;
 }
 .content-footer {
     background-color: var(--azul-contraste);
     width: 100%;
-    height: 354px;
+    min-height: 354px;
     padding: 41px 90px;
+    display: flex;
+
     
 }
 .name-icone {
     display: flex;
     gap: 15px;
-    justify-content: flex-start;
-    align-items: flex-start;
+   width: 408px;
+   height: 173.15px;
 }
 .logo-img {
     width: 151.41px;
@@ -85,9 +87,15 @@ html, body {
     text-align: center;
 }
 .description {
-    display: absolute;
+    z-index: 3;
+    width: 754px;
+    height: 242px;
     color: #ffffff;
 
+}
+.description p {
+    display: flex;
+    position: relative;
 }
 .footer-contrast {
     width: 100%;
@@ -119,7 +127,9 @@ html, body {
 }
 .container-linha {
     display: flex;
-    position: relative;
-    left: 450px;
-    top: -210px;
+    width: 2px;
+    height: 220px;
+}
+.description span a {
+    color: var(--cinza);
 }
