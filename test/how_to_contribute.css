@@ -44,6 +44,7 @@ h2 {
 
 h3 {
     font-weight: 700;
+    font-size: 1rem;
 }
 
 p, ul {
@@ -98,7 +99,9 @@ ul {
     margin-left: 30px;
 }
 
-#contribua_cadastrando > div {
+#contribua_cadastrando > div,
+#contribua_programando > div,
+.subtopico > div {
     display: flex;
 }
 
@@ -113,6 +116,22 @@ ul {
     border: 1px solid var(--cor_titulo);
 }
 
+#contribua_programando > div {
+    display: flex;
+}
+
+.subtopico {
+    display: grid;
+}
+
+.subtopico .marcador {
+    padding: 0px 9.5px;
+}
+
+.subtopico {
+    display: grid;
+    gap: 30px;
+}
 /*
 @media (max-width: 1439px)
 */
