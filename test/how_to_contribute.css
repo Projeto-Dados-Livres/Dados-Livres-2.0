@@ -31,6 +31,7 @@ body {
     margin: 80px auto 160px auto;
     display: grid;
     gap: 50px;
+    padding: 0px 80px;
 }
 
 h1 {
@@ -49,6 +50,7 @@ h3 {
 
 p, ul {
     font-weight: 600;
+    white-space: preline;
 }
 
 section {
@@ -109,11 +111,13 @@ ul {
     display: flex;
     gap: 90px;
     margin: auto;
+    flex-wrap: wrap;
 }
 
 #exemplos img {
     max-width: 300px;
     border: 1px solid var(--cor_titulo);
+    margin: 0px auto;
 }
 
 #contribua_programando > div {
@@ -126,12 +130,10 @@ ul {
 
 .subtopico .marcador {
     padding: 0px 9.5px;
+    min-width: 34px;
 }
 
 .subtopico {
     display: grid;
     gap: 30px;
 }
-/*
-@media (max-width: 1439px)
-*/
