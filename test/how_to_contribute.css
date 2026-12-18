@@ -1,0 +1,106 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+html {
+    font-size: 24px;
+}
+
+:root {
+    --cor_titulo: #5684D8;
+    --cor_realce: #0071FF;
+    --cor_contraste: #323B50;
+    --cor_fundo_escuro: #151617;
+}
+
+body {
+    background-color: #E9E9E9;
+    font-family: "Montserrat", sans-serif;
+    color: var(--cor_contraste);
+}
+
+
+
+#main_como_contribuir {
+    max-width: 1280px;
+    margin: 80px auto 160px auto;
+    display: grid;
+    gap: 50px;
+}
+
+h1 {
+    font-size: 2rem;
+    color: var(--cor_contraste);
+}
+
+h2 {
+    font-size: 1.33rem;
+}
+
+h3 {
+    font-weight: 700;
+}
+
+p, ul {
+    font-weight: 600;
+}
+
+section {
+    display: grid;
+    gap: 40px;
+}
+
+#agradecimento {
+    color: var(--cor_titulo);
+}
+
+.marcador {
+    color: white;
+    background-color: var(--cor_titulo);
+    height: 29px;
+    min-width: 29px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-around;
+    margin-right: 5px;
+}
+
+/* 5 REGRAS DE ESTILO PARA USAR EM TODOs OS LINKS DO SITE */
+
+a {
+    color: var(--cor_realce);
+    font-weight: 600;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+a:active {
+    color: var(--cor_titulo);
+}
+
+#importante {
+    box-shadow: 0px 0px 4px var(--cor_titulo);
+    padding: 30px;
+    border-radius: 20px;
+    display: flex;
+    flex-wrap: nowrap;
+}
+
+ul {
+    margin-left: 30px;
+}
+
+#contribua_cadastrando > div {
+    display: flex;
+}
+
+/*
+@media (max-width: 1439px)
+*/
