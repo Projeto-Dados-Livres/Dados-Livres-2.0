@@ -102,6 +102,17 @@ ul {
     display: flex;
 }
 
+#exemplos {
+    display: flex;
+    gap: 90px;
+    margin: auto;
+}
+
+#exemplos img {
+    max-width: 300px;
+    border: 1px solid var(--cor_titulo);
+}
+
 /*
 @media (max-width: 1439px)
 */
