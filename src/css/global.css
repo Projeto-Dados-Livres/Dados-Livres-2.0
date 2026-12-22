@@ -53,9 +53,11 @@ html, body {
 }
 .name-icone {
     display: flex;
-    gap: 15px;
-   width: 408px;
-   height: 173.15px;
+    gap: 25px;
+    margin-top: 49.42px;
+    margin-bottom: 49.42px;
+    width: 408px;
+    height: 173.15px;
 }
 .logo-img {
     width: 151.41px;
@@ -87,15 +89,20 @@ html, body {
     text-align: center;
 }
 .description {
-    z-index: 3;
     width: 754px;
     height: 242px;
+    margin-left: 53px;
+    margin-top: 15px;
+    margin-bottom: 15px;
     color: #ffffff;
 
 }
 .description p {
-    display: flex;
-    position: relative;
+    font-size: 28px;
+    font-weight: 500;
+    letter-spacing: 12%;
+    line-height: 2.0;
+ 
 }
 .footer-contrast {
     width: 100%;
@@ -130,6 +137,8 @@ html, body {
     width: 2px;
     height: 220px;
 }
-.description span a {
+.description a {
     color: var(--cinza);
+    display: inline;
+    text-decoration: underline;
 }
