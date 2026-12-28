@@ -44,6 +44,9 @@ ol {
     height: 76.43px;
 
 }
+.link-img {
+    display: inline;
+}
 header div {
     padding-top: 38px;
     padding-bottom: 40px;
@@ -53,13 +56,33 @@ header div {
 header div nav {
     display: inline;
 }
-.do-login {
+header div nav ul {
+    display: flex;
+    gap: 25px;
+}
+.do-login button {
+    width: 176px;
+    height: 52px;
     border-radius: 83px;
+    background-color: var(--Realce-azul);
     border: none;
     padding-right: 14px;
     padding-top: 14px;
     padding-left: 15px;
-    padding-bottom: 2px;
+    padding-bottom: 20px;
+}
+.sign-up , .enter {
+    letter-spacing: 7.5%;
+    font-weight: bold;
+    font-size: 20px;
+
+}
+.sign-up {
+    color: var(--branco);
+}
+.enter {
+    color: var(--Realce-azul);
+    text-decoration: underline;
 }
 .links-header {
     color: var(--cinza);
@@ -67,6 +90,11 @@ header div nav {
     font-size: 20px;
     font-weight: 500;
 }
+
+
+
+
+
 
 #container-footer {
     width: 100%;
