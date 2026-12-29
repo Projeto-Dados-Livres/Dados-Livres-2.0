@@ -21,6 +21,7 @@
 }
 html, body {
     min-width: 100%;
+    height: 100vh;
 }
 :root {
     --Realce-azul: #0071FF;
@@ -38,14 +39,15 @@ ol {
   padding: 0;
 }
 
-
 .img-logo {
     width: 75.63px;
     height: 76.43px;
 
 }
 .link-img {
-    display: inline;
+    display: inline-block;
+    width: 75.63px;
+    height: 76.43px;
 }
 header div {
     padding-top: 38px;
@@ -56,11 +58,16 @@ header div {
 header div nav {
     display: inline;
 }
+
 header div nav ul {
-    display: flex;
+    display: inline-flex;
     gap: 25px;
 }
-.do-login button {
+.do-login {
+    gap: 25px;
+}
+.do-login .sign-up {
+    display: inline-block;
     width: 176px;
     height: 52px;
     border-radius: 83px;
