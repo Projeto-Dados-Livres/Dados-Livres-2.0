@@ -49,11 +49,14 @@ ol {
     width: 75.63px;
     height: 76.43px;
 }
+
+/* HEADER */
+
 header div {
     padding-top: 38px;
     padding-bottom: 40px;
-    padding-left: 89px;
-    padding-right: 89px;
+    max-width: 1262px;
+    margin: auto;
 }
 header div nav {
     display: inline;
