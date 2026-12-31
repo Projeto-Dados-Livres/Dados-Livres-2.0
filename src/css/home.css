@@ -12,3 +12,92 @@
     font-weight: 100 700;
     font-style: normal;
 }
+:root {
+    --Realce-azul: #0071FF;
+    --azul-contraste: #608BC1;
+    --branco: #ffffff;
+    --textos-footer : #E9E9E9;
+    --fundo-de-pagina: #151617;
+    --cinza: #323B50;
+
+}
+
+.container-img {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-image: 
+    linear-gradient(to right, rgba(0,0,0,0) 0%, rgba(0,0,0,1) 100%), url(../../assets/imgs/home_image.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    min-width: 100%;
+    max-width: 1440px;
+    max-height: 510px;
+    height: 510px;
+    display: block;
+}
+.text-logo {
+    padding-top: 117px;
+    padding-right: 89.72px;
+    padding-bottom: 132px;
+    padding-left: 90px;
+    display: flex;
+    align-items: center;
+    gap: 12.25rem;
+}
+.logo-name {
+    display: flex;
+    gap: 72px;
+    width: 639px;
+}
+.logo-home {
+    display: inline-block;
+}
+main section div h1 {
+    font-family: 'BigShoulders','Montserrat','sans-serif';
+    font-size: 96px;
+    display: inline;
+    letter-spacing: 10%;
+}
+.h1-white {
+    display: block;
+}
+
+.paragraph-button p {
+    display: inline-block;
+}
+.paragraph-button {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-right: 89.72px;
+}
+.paragraph-button p {
+    width: 24ch;
+    font-size: 1.625rem;
+    letter-spacing: 14%;
+    text-align: left;
+    color: var(--branco);
+    margin-bottom: 20px;
+    
+}
+.mark-text {
+    font-weight: bold;
+    color: var(--Realce-azul);
+}
+.bold {
+    font-weight: bold;
+}
+
+.paragraph-button a {
+    max-width: 241px;
+    max-height: 66px;
+    border-radius: 64px;
+    padding: 15.5px 22.5px 16.5px 21.72px;
+    background-color: var(--azul-contraste);
+    color: var(--branco);
+    font-weight: bolder;
+    font-size: 30px;
+    letter-spacing: 10%;
+}
