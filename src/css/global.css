@@ -38,18 +38,26 @@ ol {
 }
 
 .img-logo {
-    width: 75.63px;
+    width: 100%;
+    max-width: 75.63px;
     height: 76.43px;
 
 }
 .link-img {
     display: inline-block;
-    width: 75.63px;
+    width: 100%;
+    max-width: 75.63px;
     height: 76.43px;
 }
 header {
+    width: 100vw;
     padding: 38px 89px 40px 89px;
     gap: 45px;
+    position: sticky;
+    top: 0;
+    left: 0;
+    background-color: var(--branco);
+    z-index: 1000;
 }
 header div {
     display: flex;
@@ -72,9 +80,9 @@ header div nav ul {
 }
 .do-login .sign-up {
     display: inline-block;
-    width: 176px;
+    width: 100%;
+    max-width: 176px;
     height: 52px;
-    border-radius: 83px;
     background-color: var(--Realce-azul);
     border: none;
     padding-right: 14px;
@@ -90,6 +98,8 @@ header div nav ul {
 }
 .sign-up {
     color: var(--branco);
+    padding: 14px 28px;
+    border-radius: 83px;
 }
 .enter {
     color: var(--Realce-azul);
@@ -125,11 +135,13 @@ header div nav ul {
     gap: 25px;
     margin-top: 49.42px;
     margin-bottom: 49.42px;
-    width: 408px;
+    width: 100%;
+    max-width: 408px;
     height: 173.15px;
 }
 .logo-img {
-    width: 151.41px;
+    width: 100%;
+    max-width: 151.41px;
     height: 153px;
     filter: drop-shadow(1px 1px 0px var(--cinza)) 
             drop-shadow(-1px -1px 0px var(--cinza)) 
@@ -158,7 +170,8 @@ header div nav ul {
     text-align: center;
 }
 .description {
-    width: 754px;
+    width: 100%;
+    max-width: 754px;
     height: 242px;
     margin-left: 53px;
     margin-top: 15px;
@@ -180,7 +193,8 @@ header div nav ul {
     color: var(--branco);
 }
 .icon-gitlab , .icon-telegram {
-    width: 47.41px;
+    width: 100%;
+    max-width: 47.41px;
     height: auto;
 
 }
