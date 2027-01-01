@@ -21,6 +21,10 @@
     --cinza: #323B50;
 
 }
+html,body {
+    min-width: 100%;
+    height: 100vh;
+}
 
 .container-img {
     display: flex;
@@ -53,15 +57,21 @@
 }
 .logo-home {
     display: inline-block;
+    max-width: 100%;
+    height: auto;
 }
-main section div h1 {
+.titulo {
     font-family: 'BigShoulders','Montserrat','sans-serif';
     font-size: 96px;
     display: inline;
     letter-spacing: 10%;
+    color: var(--azul-contraste);
+    font-weight: bold;
 }
 .h1-white {
     display: block;
+    color: var(--branco);
+    font-weight: 200;
 }
 
 .paragraph-button p {
